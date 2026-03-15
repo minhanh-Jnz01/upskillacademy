@@ -1,0 +1,373 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #ffffffbd;
+}
+html, body{
+    background-color: #000928;
+    margin: 0;
+}
+.header{
+    position: fixed;
+    z-index: 10000;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.logo-homePage {
+    margin-right: 70px;
+    margin-left: 50px;
+}
+.logo{
+    font-size:18px;
+    font-weight:700;
+    background:linear-gradient(90deg,#4facfe,#00f2fe);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+
+.logo-homePage > img{
+    /* margin-left: 5px; */
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    padding: 8px 8px;
+}
+.nav-link{
+    margin:25px 30px 25px 30px;
+    color: #7f93bcf1;
+    font-size: 18px;
+    transition:0.3s;
+}
+.nav-link:hover{
+    color: #ffffff;
+    transform:translateY(-7px);
+}
+.btn-auth{
+    display: flex;
+    flex-direction: row;
+    margin-top: 25px;
+    gap: 20px;
+}
+.flex{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* color: #ffffffbd !important; */
+}
+.banner{
+    background-image: url(../img/hình\ ảnh\ về\ giáo\ dục\ trong\ lĩnh\ vực\ công\ nghệ\ thông\ tin\ quản\ trị\ chuyển\ đổi\ số\ tone\ màu\ xanh\ duong\ chủ\ đạo\ phù\ hợp\ với\ làm\ back\ ground\ banner\ của\ website\ \(1\).jpg);
+    margin-top: 7%;
+    max-width: 1600px;
+    width: 100%;
+    min-height: 596px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(17, 34, 64, 0.56);
+}
+.content-banner{
+    margin: 9% 5% ;
+}
+.content-banner > h1{
+    font-size: 60px;
+    font-weight: 700 bold;
+}
+.content-banner > p{
+    margin-top: 2%;
+    font-size: 19px;
+    font-weight: 700 bold;
+    font-style: italic;
+    color:#fff;
+}
+.content-link {
+    color: #fff;
+    margin: 5% 0 ;
+    transition:0.3s;
+}
+
+.content-link:hover{
+    transform:translateY(-10px);
+}
+
+
+.content-link > a{
+    color: #fff;
+    margin-right: 5%;
+    text-decoration: none;
+    font-size: 20px;
+    /* font-weight: bold; */
+}
+
+.tittle-cards{
+    padding-top:50px;
+    color: #ffffff;
+    text-align: center;
+    font-size: 50px;
+}
+.cards{
+    padding: 50px;
+    max-width: 1800px;
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.course-card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+    height: 400px;
+    background-image: url(../img/image.png);
+}
+
+.course-card:hover{
+    transform:translateY(-7px);
+    border: 1px solid yellow;
+}
+
+.course-card{
+    max-width: 600px;
+
+
+}
+
+.course-content{
+    padding:20px;
+}
+
+.course-content h3{
+    margin-top: 30px;
+    margin-bottom:10px;
+    color: #ffffff;
+    background-color: #fafafa62;
+
+}
+
+.course-content p{
+    font-size:14px;
+    color:#7c1ddb;
+    background-color: #fafafa71;
+    font-style: italic;
+}
+
+.course-info{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+    font-size:13px;
+}
+
+.course-content button{
+    margin-top: 50px;
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#007bffa7;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.course-content button:hover{
+    background:#02214e;
+}
+
+.about{
+    padding:80px 10%;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    margin-top: 50px;
+}
+.about-img{
+    transition:0.3s;
+    box-shadow: 0 10px 25px rgba(2, 15, 36, 0.56);
+}
+
+.about-img img{
+    max-width:1150px;
+    width:100%;
+    border-radius:10px;
+    padding: 0;
+}
+.about-img:hover{
+    transform:translateY(-5px);
+}
+
+.about-content h2{
+    font-size:32px;
+    margin-bottom:20px;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+.about-content p{
+    margin-bottom:15px;
+    line-height:1.6;
+    color:#bebaba;
+    font-size: 18px;
+}
+
+.about-btn{
+    padding:10px 20px;
+    background:#2868adbd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+        transition:0.3s;
+}
+.about-btn:hover{
+    background-color: #061c69;
+        transform:translateY(-7px);
+}
+
+.footer{
+    margin-top: 50px;
+    color:white;
+    padding:50px 10%;
+    border-top: 1px solid rgba(255, 255, 255, 0.693) ;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+
+.footer-bottom{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid #444;
+    padding-top:15px;
+}
+
+/*Tablet */
+@media (max-width: 992px){
+
+    .nav-link{
+        margin:10px 15px;
+        font-size:16px;
+    }
+
+    .btn-auth{
+        flex-direction:column;
+        margin-top:10px;
+        gap:10px;
+    }
+
+    .banner{
+        margin-top:100px;
+        border-radius:20px;
+        min-height:450px;
+    }
+
+    .content-banner h1{
+        font-size:40px;
+    }
+
+    .content-banner p{
+        font-size:16px;
+    }
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-img img{
+        max-width:100%;
+    }
+
+    .cards{
+        gap:30px;
+        padding:30px;
+    }
+
+}
+
+
+/* Mobile  */
+@media (max-width: 576px){
+
+    .logo-homePage{
+        margin-left:10px;
+        margin-right:10px;
+    }
+
+    .logo-homePage img{
+        width:45px;
+        height:45px;
+    }
+
+    .banner{
+        margin-top:120px;
+        border-radius:15px;
+        min-height:350px;
+    }
+
+    .content-banner{
+        margin:10%;
+        text-align:center;
+    }
+
+    .content-banner h1{
+        font-size:28px;
+    }
+
+    .content-banner p{
+        font-size:14px;
+    }
+
+    .content-link a{
+        display:block;
+        margin:10px 0;
+        font-size:16px;
+    }
+
+    .tittle-cards{
+        font-size:30px;
+    }
+
+    .cards{
+        padding:20px;
+        gap:20px;
+    }
+
+    .course-card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .about{
+        padding:50px 20px;
+    }
+
+    .about-content h2{
+        font-size:32px;
+    }
+
+    .about-content p{
+        font-size:16px;
+    }
+
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+}

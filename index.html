@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UpSkill Academy</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav 
+        class="navbar navbar-expand-lg bg-body-tertiary"
+        style="background-color: #000928 !important"
+      >
+        <div class="container-fluid g-5">
+          <div class="logo-homePage">
+            <img src="./img/logoHome.png" />
+            <span class="logo">UpSkill Academy</span>
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+              <a class="nav-link" href="#home">Trang chủ</a>
+              <a class="nav-link" aria-current="page" href="#introduce">Giới thiệu</a>
+              <a class="nav-link" href="#learning">Khóa học</a>
+              <!-- <a class="nav-link" href="#">Pricing</a> -->
+              <a
+                class="nav-link"
+                aria-disabled="true"
+                style="margin-right: 400px"
+                href="#contact"
+                >liên hệ</a
+              >
+              <div class="btn-auth">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  style="
+                    width: 180px;
+                    height: 45px;
+                    background-color: #073c74;
+                    border: none;
+                  "
+                >
+                  Khóa học của tôi
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  style="
+                    width: 130px;
+                    height: 45px;
+                    background-color: #073c74;
+                    border: none;
+                  "
+                >
+                  Đăng ký ngay
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="main flex" id="home">
+      <section class="banner"  >
+        <div class="content-banner">
+          <h1>Học Viện CNTT & Quản Trị UpSkill</h1>
+          <p>
+            Tư vấn & đào tạo công nghệ thông tin, quản trị, chuyển đổi số. Triển
+            khai các dự án phần mềm dành cho doanh nghiệp (LCMS, ERP, AI HR, AI
+            Marketing...)
+          </p>
+          <div class="content-link">
+            <a href="#">>>> Xem khóa học</a>
+            <a href="#">>>> Liên hệ với chúng tôi</a>
+          </div>
+        </div>
+      </section>
+      <section class="about" id="introduce">
+        <div class="about-container">
+          <div class="about-img">
+            <img
+              src="https://scontent.fsgn8-4.fna.fbcdn.net/v/t39.30808-6/616391778_122281623902222470_6304577537079676761_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeE4s2o3WNBKEoqZMqXGvBHb9lrJZVdoLDH2WsllV2gsMQw3S53Q1tvnZnAjpdE0Dy6H6SLylQgGwhCUL6oQGtDe&_nc_ohc=IGSPWWlChhkQ7kNvwER5DJQ&_nc_oc=AdnJ30txEuycWMrxmxRW22M1U_O-bO7b8cajyNnKWTWd8p1FxnjPwhQlV-a8rjw8mhQ&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=kjVMNpvv4J_r4A87Xf-H8w&_nc_ss=8&oh=00_AfyaqrvCVItZXbdBOsHtczMOjkqmCFxFGe0PlKBl1ggdig&oe=69BC4698"
+              alt="about us"
+            />
+          </div>
+
+          <div class="about-content">
+            <h2>Về Chúng Tôi</h2>
+            <p>
+              <strong class="logo">UpSkill Academy</strong> là học viện đào tạo công nghệ thông tin với mục
+              tiêu giúp học viên xây dựng nền tảng lập trình vững chắc và kỹ
+              năng thực tế.
+            </p>
+            <p>
+              Chúng tôi cung cấp các khóa học từ Frontend, Backend, Full Stack
+              đến Python,... giúp học viên sẵn sàng làm việc trong môi trường
+              công nghệ. Chúng tôi tư vấn & đào tạo công nghệ thông tin, quản
+              trị, chuyển đổi số. Triển khai các dự án phần mềm dành cho doanh
+              nghiệp (LCMS, ERP, AI HR, AI Marketing...)
+            </p>
+            <button class="about-btn">Tìm hiểu thêm</button>
+          </div>
+        </div>
+      </section>
+      <section id="learning">
+        <h2  class="tittle-cards">Các khóa học nổi bật</h2>
+        <div class="cards flex">
+          <div class="course-card">
+            <div class="course-content">
+              <h3>Frontend Development</h3>
+              <p>
+                Learn HTML, CSS and JavaScript to build modern responsive
+                websites.
+              </p>
+              <div class="course-info">
+                <span>8 weeks</span>
+                <span>Beginner</span>
+              </div>
+              <button>Xem khóa học</button>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-content">
+              <h3>Backend Development</h3>
+              <p>
+                Học cách xây dựng hệ thống phía máy chủ, tạo API và xử lý dữ
+                liệu cho các ứng dụng web hiện đại.
+              </p>
+              <div class="course-info">
+                <span>8 weeks</span>
+                <span>Beginner</span>
+              </div>
+              <button>Xem khóa học</button>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-content">
+              <h3>Fullstack Development</h3>
+              <p>
+                Phát triển ứng dụng web hoàn chỉnh từ giao diện người dùng đến
+                hệ thống phía máy chủ.
+              </p>
+              <div class="course-info">
+                <span>8 weeks</span>
+                <span>Beginner</span>
+              </div>
+              <button>Xem khóa học</button>
+            </div>
+          </div>
+          <div class="course-card">
+            <div class="course-content">
+              <h3>Python Development</h3>
+              <p>
+                Làm quen với Python và tư duy lập trình để xây dựng các ứng dụng
+                và xử lý dữ liệu hiệu quả.
+              </p>
+              <div class="course-info">
+                <span>8 weeks</span>
+                <span>Beginner</span>
+              </div>
+              <button>Xem khóa học</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer"  id="contact">
+      <div class="footer-container" >
+        <div class="footer-col">
+          <h3 class="logo" style="font-size: 32px !important;">UpSkill Academy</h3>
+          <p>
+            Nền tảng đào tạo công nghệ giúp bạn phát triển kỹ năng lập trình và
+            xây dựng sự nghiệp trong ngành IT, quản trị, chuyển đổi số.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3 class="logo">Liên hệ</h3>
+          <p>Email: admin@upskillacademy.vn</p>
+          <p>Phone: 070 812 2097</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 UpSkill Academy. All rights reserved.</p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
