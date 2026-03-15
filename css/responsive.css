@@ -1,0 +1,116 @@
+/*Tablet */
+@media (max-width: 992px){
+
+    .nav-link{
+        margin:10px 15px;
+        font-size:16px;
+    }
+
+    .btn-auth{
+        flex-direction:column;
+        margin-top:10px;
+        gap:10px;
+    }
+
+    .banner{
+        margin-top:100px;
+        border-radius:20px;
+        min-height:450px;
+    }
+
+    .content-banner h1{
+        font-size:40px;
+    }
+
+    .content-banner p{
+        font-size:16px;
+    }
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-img img{
+        max-width:100%;
+    }
+
+    .cards{
+        gap:30px;
+        padding:30px;
+    }
+
+}
+
+
+/* Mobile  */
+@media (max-width: 576px){
+
+    .logo-homePage{
+        margin-left:10px;
+        margin-right:10px;
+    }
+
+    .logo-homePage img{
+        width:45px;
+        height:45px;
+    }
+
+    .banner{
+        margin-top:120px;
+        border-radius:15px;
+        min-height:350px;
+    }
+
+    .content-banner{
+        margin:10%;
+        text-align:center;
+    }
+
+    .content-banner h1{
+        font-size:28px;
+    }
+
+    .content-banner p{
+        font-size:14px;
+    }
+
+    .content-link a{
+        display:block;
+        margin:10px 0;
+        font-size:16px;
+    }
+
+    .tittle-cards{
+        font-size:30px;
+    }
+
+    .cards{
+        padding:20px;
+        gap:20px;
+    }
+
+    .course-card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .about{
+        padding:50px 20px;
+    }
+
+    .about-content h2{
+        font-size:32px;
+    }
+
+    .about-content p{
+        font-size:16px;
+    }
+
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+}
